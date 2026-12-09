@@ -1,4 +1,4 @@
-FROM jenkins/jenkins:2.591
+FROM jenkins/jenkins:2.594
 
 COPY plugins.txt /usr/share/jenkins/ref/plugins.txt
 
