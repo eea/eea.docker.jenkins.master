@@ -5,6 +5,11 @@
 - Upgrade to Jenkins 2.594
 - Upgrade plugins
 
+## 2.594 (2026-12-09)
+
+- Upgrade to Jenkins 2.594
+- Upgrade plugins
+
 ## 2.591 (2026-11-18)
 
 - Upgrade to Jenkins 2.591
