@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased
+## 2.594-1 (2026-12-11)
+
 
 - Run as the `jenkins` user (uid/gid 1000) of the base image instead of root: the former
   `USER ${user}` used a build ARG that is not defined in this Dockerfile, so the image ran as root.
