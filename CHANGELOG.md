@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- Run as the `jenkins` user (uid/gid 1000) of the base image instead of root: the former
+  `USER ${user}` used a build ARG that is not defined in this Dockerfile, so the image ran as root.
+  **Before deploying**, JENKINS_HOME files written by root must be given to uid 1000
+  (helm chart `jenkins-master` with `volumePermissions.enabled=true` does it).
+- Ship the GitHub SSH host keys in `/usr/share/jenkins/ref/.ssh/known_hosts` (copied into
+  JENKINS_HOME on start when missing); `~/.ssh` was written into the JENKINS_HOME volume
+  at build time and never ended up in the image
+
 ## 2.594 (2026-12-09)
 
 - Upgrade to Jenkins 2.594
